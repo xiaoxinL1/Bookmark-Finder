@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bookmark Finder</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<div class="app">
+  <div class="hd">
+    <div class="brand">
+      <svg class="ico" width="20" height="20" viewBox="0 0 128 128" fill="none">
+        <path d="M38 28 L64 48 L90 28 L90 100 L64 80 L38 100 Z" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/>
+        <circle cx="64" cy="58" r="14" stroke="currentColor" stroke-width="5"/>
+        <line x1="64" y1="44" x2="64" y2="34" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <line x1="78" y1="58" x2="86" y2="58" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <line x1="50" y1="58" x2="42" y2="58" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+      <h1 class="tit">Bookmarks</h1>
+    </div>
+    <span class="cnt" id="bookmarkCount">0</span>
+  </div>
+
+  <div class="sr">
+    <svg class="sr-i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+    </svg>
+    <input type="text" id="searchInput" placeholder="搜索书签..." autocomplete="off" spellcheck="false"/>
+    <kbd class="sr-k">/</kbd>
+  </div>
+
+  <div class="fnav" id="folderNav"></div>
+
+  <div class="lst" id="bookmarkList"></div>
+
+  <div class="ft">
+    <span class="ft-hint"><kbd>↑↓</kbd>导航 <kbd>Enter</kbd>打开 <kbd>Esc</kbd>关闭 <kbd id="popupShortcut">Ctrl+Shift+K</kbd>全局搜索</span>
+  </div>
+</div>
+<script src="popup.js"></script>
+</body>
+</html>

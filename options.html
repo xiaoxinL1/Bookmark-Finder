@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Bookmark Finder - 设置</title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hd">
+    <div class="brand">
+      <svg class="ico" width="24" height="24" viewBox="0 0 128 128" fill="none">
+        <path d="M38 28 L64 48 L90 28 L90 100 L64 80 L38 100 Z" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/>
+        <circle cx="64" cy="58" r="14" stroke="currentColor" stroke-width="5"/>
+        <line x1="64" y1="44" x2="64" y2="34" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <line x1="78" y1="58" x2="86" y2="58" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <line x1="50" y1="58" x2="42" y2="58" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+      <h1>Bookmark Finder</h1>
+    </div>
+    <span class="ver">v2.1.0</span>
+  </header>
+
+  <main class="main">
+
+    <section class="sec">
+      <h2 class="sec-tit">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h4M10 8v4M14 8h4"/></svg>
+        全局快捷键
+      </h2>
+      <p class="sec-desc">在任意网页中按下快捷键，即可弹出书签搜索框</p>
+
+      <div class="card">
+        <div class="field">
+          <span class="field-label">当前快捷键</span>
+          <div class="shortcut-wrap">
+            <kbd id="shortcutDisplay" class="shortcut-display">Ctrl+Shift+K</kbd>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="field-label">修改快捷键</span>
+          <p class="field-hint" style="margin-bottom:10px;">
+            Chrome 扩展的快捷键由浏览器统一管理，请通过以下方式修改：
+          </p>
+          <a id="shortcutLink" class="link-btn" href="#">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            打开 Chrome 快捷键设置页面
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2 class="sec-tit">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+        使用说明
+      </h2>
+
+      <div class="card card-steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <div class="step-body">
+            <b>打开任意网页</b>
+            <p>Bookmark Finder 已自动注入到所有网页中</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <div class="step-body">
+            <b>按下快捷键</b>
+            <p>页面中央会弹出浮动搜索框</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <div class="step-body">
+            <b>输入关键词搜索</b>
+            <p>↑↓ 选择 &nbsp; Enter 打开 &nbsp; Esc 关闭</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2 class="sec-tit">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        状态
+      </h2>
+
+      <div class="card card-status">
+        <div class="stat-row">
+          <span class="stat-label">书签数量</span>
+          <span class="stat-val" id="bookmarkCount">加载中...</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">当前快捷键</span>
+          <span class="stat-val stat-accent" id="currentShortcut">--</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">注入状态</span>
+          <span class="stat-val stat-ok">已启用 (所有页面)</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <p>Bookmark Finder &mdash; 在任何地方快速搜索你的书签</p>
+  </footer>
+</div>
+
+<script src="options.js"></script>
+</body>
+</html>
